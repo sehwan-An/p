@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이디자인 — Web Designer & UI/UX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#home" class="nav-logo">이디자인</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#portfolio">Work</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="mailto:hello@example.com" class="nav-cta">연락하기</a>
+  <button class="nav-hamburger" aria-label="메뉴 열기">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- 모바일 메뉴 -->
+<div class="mobile-menu">
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#portfolio">Work</a>
+  <a href="#resume">Resume</a>
+  <a href="#contact">Contact</a>
+  <a href="mailto:hello@example.com" class="mobile-cta">연락하기</a>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-left">
+    <div class="eyebrow reveal reveal-up">웹 디자이너 &amp; UI/UX</div>
+    <h1 class="hero-display reveal reveal-up" style="--delay:0.1s">
+      디자인으로<br>
+      <em>말하는</em><br>
+      이디자인
+    </h1>
+    <p class="hero-desc reveal reveal-up" style="--delay:0.2s">
+      사용자의 눈이 머무는 곳, 손가락이 향하는 곳을 설계합니다.
+      시각적 언어로 브랜드의 이야기를 완성하는 웹 디자이너입니다.
+    </p>
+    <div class="hero-btns reveal reveal-up" style="--delay:0.3s">
+      <a href="#portfolio" class="btn-dark">작업물 보기</a>
+      <a href="#contact" class="btn-outline">협업 문의</a>
+    </div>
+    <div class="hero-tags reveal reveal-up" style="--delay:0.4s">
+      <span class="htag">UI Design</span>
+      <span class="htag">UX Research</span>
+      <span class="htag">Figma</span>
+      <span class="htag">Prototyping</span>
+      <span class="htag">Frontend</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-visual-grid">
+      <div class="vis-card" style="--vi:0">
+        <div class="vis-label">경력</div>
+        <div class="vis-num" data-count="5" data-suffix="yr">5yr</div>
+      </div>
+      <div class="vis-card" style="--vi:1">
+        <div class="vis-label">프로젝트</div>
+        <div class="vis-num" data-count="30" data-suffix="+">30+</div>
+      </div>
+      <div class="vis-card" style="--vi:2">
+        <div class="vis-label">클라이언트</div>
+        <div class="vis-num" data-count="18" data-suffix="">18</div>
+      </div>
+      <div class="vis-card" style="--vi:3">
+        <div class="vis-label">수상</div>
+        <div class="vis-num" data-count="4" data-suffix="">4</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="eyebrow reveal reveal-up">About me</div>
+  <div class="about-layout">
+    <div class="about-body">
+      <p class="reveal reveal-up" style="--delay:0.05s">
+        안녕하세요, <strong>5년차 웹 디자이너 이디자인</strong>입니다.
+        UI/UX 설계부터 HTML/CSS 직접 구현까지, 디자인과 코드 사이의
+        간극을 좁히는 일을 해왔습니다.
+      </p>
+      <p class="reveal reveal-up" style="--delay:0.15s">
+        단순히 '예쁜 화면'을 넘어, 사용자가 <strong>직관적으로 이해하고
+        기쁘게 사용하는 경험</strong>을 만드는 것이 목표입니다.
+        B2B SaaS, 이커머스, 브랜드 사이트 등 다양한 도메인에서
+        디자인 시스템을 구축한 경험이 있습니다.
+      </p>
+      <p class="reveal reveal-up" style="--delay:0.25s">
+        현재 프리랜서로 활동하며, 작은 팀의 첫 디자이너 포지션 혹은
+        에이전시와의 단기 협업을 환영합니다.
+      </p>
+    </div>
+    <div class="about-aside reveal reveal-left" style="--delay:0.1s">
+      <div class="aside-block">
+        <h4>기본 정보</h4>
+        <div class="info-item"><span class="k">이름</span><span class="v">이디자인</span></div>
+        <div class="info-item"><span class="k">직함</span><span class="v">Web Designer</span></div>
+        <div class="info-item"><span class="k">경력</span><span class="v">5년차</span></div>
+        <div class="info-item"><span class="k">위치</span><span class="v">서울, 대한민국</span></div>
+        <div class="info-item"><span class="k">학력</span><span class="v">시각디자인 학사</span></div>
+        <div class="info-item">
+          <span class="k">상태</span>
+          <span class="v"><span class="avail">협업 가능</span></span>
+        </div>
+      </div>
+      <div class="aside-block">
+        <h4>주요 툴</h4>
+        <div class="info-item"><span class="k">Design</span><span class="v">Figma · Sketch</span></div>
+        <div class="info-item"><span class="k">Motion</span><span class="v">After Effects</span></div>
+        <div class="info-item"><span class="k">Code</span><span class="v">HTML / CSS / JS</span></div>
+        <div class="info-item"><span class="k">Collab</span><span class="v">Notion · Jira</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="skills-inner">
+    <div class="eyebrow reveal reveal-up">Skills</div>
+    <h2 class="section-title reveal reveal-up" style="--delay:0.05s">디자인 역량</h2>
+    <div class="skill-grid">
+      <div class="skill-cell reveal reveal-up" style="--delay:0.00s">
+        <div class="skill-cell-icon">✦</div>
+        <h3>UI Design</h3>
+        <ul class="skill-items">
+          <li class="strong">Figma</li>
+          <li class="strong">Design System</li>
+          <li class="strong">Component Library</li>
+          <li>Adobe XD</li>
+          <li>Sketch</li>
+        </ul>
+      </div>
+      <div class="skill-cell reveal reveal-up" style="--delay:0.07s">
+        <div class="skill-cell-icon">◎</div>
+        <h3>UX Research</h3>
+        <ul class="skill-items">
+          <li class="strong">사용자 인터뷰</li>
+          <li class="strong">Usability Test</li>
+          <li class="strong">Information Architecture</li>
+          <li>Wireframing</li>
+          <li>A/B Testing</li>
+        </ul>
+      </div>
+      <div class="skill-cell reveal reveal-up" style="--delay:0.14s">
+        <div class="skill-cell-icon">⬡</div>
+        <h3>Frontend</h3>
+        <ul class="skill-items">
+          <li class="strong">HTML / CSS</li>
+          <li class="strong">JavaScript</li>
+          <li>Tailwind CSS</li>
+          <li>React (기초)</li>
+          <li>반응형 웹</li>
+        </ul>
+      </div>
+      <div class="skill-cell reveal reveal-up" style="--delay:0.21s">
+        <div class="skill-cell-icon">◈</div>
+        <h3>Visual Design</h3>
+        <ul class="skill-items">
+          <li class="strong">타이포그래피</li>
+          <li class="strong">브랜드 아이덴티티</li>
+          <li>Illustrator</li>
+          <li>Photoshop</li>
+          <li>컬러 이론</li>
+        </ul>
+      </div>
+      <div class="skill-cell reveal reveal-up" style="--delay:0.28s">
+        <div class="skill-cell-icon">▷</div>
+        <h3>Motion &amp; Interaction</h3>
+        <ul class="skill-items">
+          <li class="strong">Micro-interaction</li>
+          <li class="strong">Lottie / After Effects</li>
+          <li>CSS Animation</li>
+          <li>Framer</li>
+          <li>Prototyping</li>
+        </ul>
+      </div>
+      <div class="skill-cell reveal reveal-up" style="--delay:0.35s">
+        <div class="skill-cell-icon">◻</div>
+        <h3>Collaboration</h3>
+        <ul class="skill-items">
+          <li class="strong">디자인 핸드오프</li>
+          <li class="strong">개발팀 협업</li>
+          <li>Zeplin / Dev Mode</li>
+          <li>Agile / Scrum</li>
+          <li>멘토링</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="eyebrow reveal reveal-up">Selected Work</div>
+  <h2 class="section-title reveal reveal-up" style="--delay:0.05s">주요 작업물</h2>
+  <div class="portfolio-filter reveal reveal-up" style="--delay:0.1s">
+    <button class="filter-btn on" onclick="filterWork(this,'all')">All</button>
+    <button class="filter-btn" onclick="filterWork(this,'ui')">UI Design</button>
+    <button class="filter-btn" onclick="filterWork(this,'ux')">UX / Research</button>
+    <button class="filter-btn" onclick="filterWork(this,'brand')">Branding</button>
+  </div>
+  <div class="works-grid" id="works">
+
+    <a href="#" class="work-card featured reveal reveal-up" style="--delay:0.0s" data-cat="ui">
+      <div class="work-thumb wt-1">
+        <div class="mock-screen" style="width:360px;height:220px;">
+          <div class="mock-bar"><div class="mock-dot"></div><div class="mock-dot"></div><div class="mock-dot"></div></div>
+          <div class="mock-body">
+            <div class="mock-line dark"></div>
+            <div class="mock-line" style="width:40%;"></div>
+            <div class="mock-blocks">
+              <div class="mock-block"></div>
+              <div class="mock-block" style="background:#E8EBF5;"></div>
+              <div class="mock-block" style="background:#EEF1F8;"></div>
+            </div>
+            <div class="mock-line" style="width:75%;margin-top:8px;"></div>
+            <div class="mock-line" style="width:50%;"></div>
+          </div>
+        </div>
+      </div>
+      <div class="work-info">
+        <div class="work-meta">
+          <span class="work-cat">UI Design · Design System</span>
+          <span class="work-year">2024</span>
+        </div>
+        <h3>SaaS 어드민 대시보드 리디자인</h3>
+        <p>B2B 분석 플랫폼의 전체 UI 개편. 100개 이상의 컴포넌트를 Figma Design System으로 정리하고, 개발팀과의 핸드오프 효율을 40% 향상.</p>
+        <div class="work-tags">
+          <span class="wtag">Figma</span><span class="wtag">Design System</span>
+          <span class="wtag">B2B SaaS</span><span class="wtag">Data Viz</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="#" class="work-card reveal reveal-up" style="--delay:0.1s" data-cat="ux">
+      <div class="work-thumb wt-2">
+        <div class="mock-screen">
+          <div class="mock-bar" style="background:#C9A96E;"></div>
+          <div class="mock-body">
+            <div class="mock-line dark" style="width:55%;"></div>
+            <div class="mock-line" style="width:80%;"></div>
+            <div class="mock-blocks">
+              <div class="mock-block" style="background:#F5EFE2;"></div>
+              <div class="mock-block" style="background:#EEE8D8;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="work-info">
+        <div class="work-meta"><span class="work-cat">UX Research</span><span class="work-year">2024</span></div>
+        <h3>이커머스 구매 전환 개선</h3>
+        <p>사용자 인터뷰 12명 + 히트맵 분석으로 장바구니 이탈 원인 파악. 리디자인 후 전환율 22% 상승.</p>
+        <div class="work-tags">
+          <span class="wtag">UX Research</span><span class="wtag">Usability Test</span><span class="wtag">E-Commerce</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="#" class="work-card reveal reveal-up" style="--delay:0.2s" data-cat="brand">
+      <div class="work-thumb wt-3">
+        <div class="mock-screen">
+          <div class="mock-bar" style="background:#3CBF6A;"></div>
+          <div class="mock-body">
+            <div class="mock-line dark" style="width:45%;background:#C0DDBB;"></div>
+            <div class="mock-line" style="width:70%;"></div>
+            <div class="mock-blocks">
+              <div class="mock-block" style="background:#E8F5E0;"></div>
+              <div class="mock-block" style="background:#D5EDCC;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="work-info">
+        <div class="work-meta"><span class="work-cat">Branding · Web</span><span class="work-year">2023</span></div>
+        <h3>스타트업 브랜드 사이트</h3>
+        <p>핀테크 스타트업의 BI 가이드라인부터 랜딩페이지까지. 브랜드 아이덴티티와 디지털 경험을 하나의 톤으로 통일.</p>
+        <div class="work-tags">
+          <span class="wtag">Branding</span><span class="wtag">Landing Page</span><span class="wtag">HTML/CSS</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="#" class="work-card reveal reveal-up" style="--delay:0.3s" data-cat="ui">
+      <div class="work-thumb wt-4">
+        <div class="mock-screen">
+          <div class="mock-bar" style="background:#534AB7;"></div>
+          <div class="mock-body">
+            <div class="mock-line dark" style="background:#C8C4F0;width:60%;"></div>
+            <div class="mock-line" style="width:85%;"></div>
+            <div class="mock-blocks">
+              <div class="mock-block" style="background:#EEEDFE;"></div>
+              <div class="mock-block" style="background:#E2E0FB;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="work-info">
+        <div class="work-meta"><span class="work-cat">Mobile UI</span><span class="work-year">2023</span></div>
+        <h3>헬스케어 모바일 앱 UI</h3>
+        <p>건강 데이터 트래킹 앱의 iOS/Android UI 설계. 복잡한 건강 지표를 직관적인 시각화로 풀어낸 인터페이스.</p>
+        <div class="work-tags">
+          <span class="wtag">Mobile UI</span><span class="wtag">iOS / Android</span><span class="wtag">Data Viz</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume">
+  <div class="resume-inner">
+    <div class="eyebrow reveal reveal-up">Resume</div>
+    <h2 class="section-title reveal reveal-up" style="--delay:0.05s">경력 &amp; 학력</h2>
+    <div class="resume-cols">
+      <div>
+        <div class="r-section">
+          <div class="r-label reveal reveal-up">경력</div>
+          <div class="r-item reveal reveal-up" style="--delay:0.05s">
+            <div class="r-period">2022.06 — 현재</div>
+            <div class="r-title">Lead Web Designer</div>
+            <div class="r-place">디자인스튜디오 주식회사</div>
+            <div class="r-desc">SaaS 플랫폼 UI 리드, 디자인 시스템 구축, 주니어 디자이너 2인 멘토링. 주요 클라이언트 5개사 프로젝트 총괄.</div>
+          </div>
+          <div class="r-item reveal reveal-up" style="--delay:0.12s">
+            <div class="r-period">2020.03 — 2022.05</div>
+            <div class="r-title">UI/UX Designer</div>
+            <div class="r-place">에이전시블루 Corp.</div>
+            <div class="r-desc">이커머스, 금융, 헬스케어 클라이언트 대상 웹/앱 UI 설계. 연 평균 6개 이상 프로젝트 수행.</div>
+          </div>
+          <div class="r-item reveal reveal-up" style="--delay:0.19s">
+            <div class="r-period">2019.01 — 2020.02</div>
+            <div class="r-title">디자인 인턴</div>
+            <div class="r-place">스타트업인큐베이터</div>
+            <div class="r-desc">스타트업 브랜딩 및 랜딩페이지 디자인 지원. Figma 워크플로우 도입 기여.</div>
+          </div>
+        </div>
+        <div class="r-section">
+          <div class="r-label reveal reveal-up">학력</div>
+          <div class="r-item reveal reveal-up" style="--delay:0.05s">
+            <div class="r-period">2015 — 2019</div>
+            <div class="r-title">시각디자인 학사</div>
+            <div class="r-place">한국예술대학교</div>
+            <div class="r-desc">타이포그래피·브랜딩 전공. 졸업 작품전 최우수상 수상.</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="r-section">
+          <div class="r-label reveal reveal-up">자격증 &amp; 수료</div>
+          <div class="cert-chips">
+            <div class="cert-chip reveal reveal-up" style="--delay:0.05s">
+              <div class="cert-badge">🏅</div>
+              <div><div class="cert-name">컴퓨터그래픽스운용기능사</div><div class="cert-yr">2019 · 한국산업인력공단</div></div>
+            </div>
+            <div class="cert-chip reveal reveal-up" style="--delay:0.12s">
+              <div class="cert-badge">✦</div>
+              <div><div class="cert-name">Google UX Design Certificate</div><div class="cert-yr">2022 · Google / Coursera</div></div>
+            </div>
+            <div class="cert-chip reveal reveal-up" style="--delay:0.19s">
+              <div class="cert-badge">◈</div>
+              <div><div class="cert-name">웹디자인기능사</div><div class="cert-yr">2018 · 한국산업인력공단</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="r-section" style="margin-top:40px;">
+          <div class="r-label reveal reveal-up">수상</div>
+          <div class="r-item reveal reveal-up" style="--delay:0.05s">
+            <div class="r-period">2024</div>
+            <div class="r-title">Red Dot Design Award</div>
+            <div class="r-place">Honorable Mention — Digital Design</div>
+          </div>
+          <div class="r-item reveal reveal-up" style="--delay:0.12s">
+            <div class="r-period">2023</div>
+            <div class="r-title">한국디자인대상</div>
+            <div class="r-place">우수상 — 디지털 미디어 부문</div>
+          </div>
+        </div>
+        <div class="resume-dl reveal reveal-up" style="--delay:0.2s">
+          <a href="#" class="btn-dark">이력서 PDF 다운로드 ↓</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="eyebrow reveal reveal-up" style="justify-content:center;">Contact</div>
+  <h2 class="reveal reveal-up" style="--delay:0.05s">함께 만들어<br><em>볼까요?</em></h2>
+  <p class="contact-sub reveal reveal-up" style="--delay:0.12s">
+    새로운 프로젝트, 협업, 또는 그냥 이야기 나누고 싶으시다면
+    편하게 연락 주세요.
+  </p>
+  <div class="contact-links reveal reveal-up" style="--delay:0.2s">
+    <a href="mailto:hello@example.com" class="clink dark">
+      <svg class="clink-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/>
+      </svg>
+      hello@example.com
+    </a>
+    <a href="https://behance.net" class="clink" target="_blank">
+      <svg class="clink-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/>
+      </svg>
+      Behance
+    </a>
+    <a href="https://dribbble.com" class="clink" target="_blank">
+      <svg class="clink-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="12" cy="12" r="10"/><path d="M4.93 4.93l14.14 14.14M4.93 19.07l14.14-14.14"/>
+      </svg>
+      Dribbble
+    </a>
+    <a href="https://instagram.com" class="clink" target="_blank">
+      <svg class="clink-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/>
+      </svg>
+      Instagram
+    </a>
+  </div>
+</section>
+
+<footer>
+  <span>© 2025 이디자인</span>
+  <span>Web Designer &amp; UI/UX — Seoul, Korea</span>
+  <a href="#home">맨 위로 ↑</a>
+</footer>
+
+<script src="script/main.js"></script>
+</body>
+</html>
